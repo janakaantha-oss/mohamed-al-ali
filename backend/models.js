@@ -45,8 +45,19 @@ const userSchema = new mongoose.Schema({
   email:        { type: String, required: true, unique: true, lowercase: true, index: true },
   passwordHash: { type: String, required: true },
   plan:         { type: String, default: 'none' },   // none | monthly | annual | team
-  createdAt:    { type: Date, default: Date.now }
+  createdAt:    { type: Date, default: Date.now },
+  lastLoginAt:  Date,
+  loginCount:   { type: Number, default: 0 }
 }, { versionKey: false });
+
+/* ---------- Lesson progress ---------- */
+const progressSchema = new mongoose.Schema({
+  userId:      { type: mongoose.Schema.Types.ObjectId, ref: 'User', index: true, required: true },
+  courseId:    { type: String, index: true, required: true },
+  lessonN:     { type: Number, required: true },
+  completedAt: { type: Date, default: Date.now }
+}, { versionKey: false });
+progressSchema.index({ userId: 1, courseId: 1, lessonN: 1 }, { unique: true });
 
 /* ---------- Contact message ---------- */
 const messageSchema = new mongoose.Schema({
@@ -61,5 +72,6 @@ module.exports = {
   Category: mongoose.model('Category', categorySchema),
   Course:   mongoose.model('Course', courseSchema),
   User:     mongoose.model('User', userSchema),
-  Message:  mongoose.model('Message', messageSchema)
+  Message:  mongoose.model('Message', messageSchema),
+  Progress: mongoose.model('Progress', progressSchema)
 };

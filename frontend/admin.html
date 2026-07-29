@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Mohamed Al Ali Academy</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .admin-wrap { max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; }
+    .stat-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 26px 0 40px; }
+    .stat-card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--panel); padding: 24px; }
+    .stat-card .big { font-family: var(--font-display); font-size: 2.4rem; color: var(--brass-bright); }
+    .stat-card .lbl { color: var(--muted); font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+    th { color: var(--brass); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+    td { color: var(--ivory-dim); }
+    td.strong { color: var(--ivory); }
+    .panel { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--panel); padding: 26px; margin-bottom: 30px; overflow-x: auto; }
+    .panel h2 { font-size: 1.3rem; margin-bottom: 16px; }
+    .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: .72rem; background: rgba(198,161,91,.14); color: var(--brass-bright); }
+    .muted-note { color: var(--muted); font-size: .88rem; }
+    @media (max-width: 700px) { .stat-cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <div class="admin-wrap">
+    <p class="seam">Admin</p>
+    <h1 style="font-size:2.2rem">Academy overview</h1>
+
+    <!-- Key gate -->
+    <div id="key-gate" class="form-card" style="margin-top:30px;max-width:440px">
+      <p class="sub">Enter the admin key to load the dashboard.</p>
+      <div class="alert" id="key-alert"></div>
+      <div class="field">
+        <label for="admin-key">Admin key</label>
+        <input id="admin-key" type="password" />
+      </div>
+      <button class="btn btn-gold btn-block" id="key-submit">Open dashboard</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dash" style="display:none">
+      <div class="stat-cards">
+        <div class="stat-card"><div class="big" id="st-total">–</div><div class="lbl">Total users</div></div>
+        <div class="stat-card"><div class="big" id="st-new">–</div><div class="lbl">New this week</div></div>
+        <div class="stat-card"><div class="big" id="st-active">–</div><div class="lbl">Logged in this week</div></div>
+      </div>
+
+      <div class="panel">
+        <h2>Users <span class="pill" id="u-count"></span></h2>
+        <table>
+          <thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Signed up</th><th>Last login</th><th>Logins</th></tr></thead>
+          <tbody id="users-body"></tbody>
+        </table>
+        <p class="muted-note" style="margin-top:10px">Showing the 50 most recent accounts.</p>
+      </div>
+
+      <div class="panel">
+        <h2>Course activity</h2>
+        <table>
+          <thead><tr><th>Course</th><th>Learners</th><th>Lessons completed</th><th>Avg completion</th></tr></thead>
+          <tbody id="course-body"></tbody>
+        </table>
+        <p class="muted-note" style="margin-top:10px" id="course-empty" hidden>No lesson progress yet — this fills up once members start completing lessons.</p>
+      </div>
+
+      <div class="panel">
+        <h2>Contact messages <span class="pill" id="m-count"></span></h2>
+        <table>
+          <thead><tr><th>From</th><th>Subject</th><th>Message</th><th>Received</th></tr></thead>
+          <tbody id="msg-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fmt = d => d ? new Date(d).toLocaleString('en-AE', { dateStyle: 'medium', timeStyle: 'short' }) : '—';
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+    async function loadDash(key) {
+      const res = await fetch('/api/admin/overview', { headers: { 'x-admin-key': key } });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Failed to load');
+
+      document.getElementById('key-gate').style.display = 'none';
+      document.getElementById('dash').style.display = 'block';
+
+      document.getElementById('st-total').textContent = data.stats.totalUsers;
+      document.getElementById('st-new').textContent = data.stats.newThisWeek;
+      document.getElementById('st-active').textContent = data.stats.activeThisWeek;
+
+      document.getElementById('u-count').textContent = data.users.length;
+      document.getElementById('users-body').innerHTML = data.users.map(u => `
+        <tr>
+          <td class="strong">${esc(u.name)}</td>
+          <td>${esc(u.email)}</td>
+          <td>${esc(u.plan)}</td>
+          <td>${fmt(u.createdAt)}</td>
+          <td>${fmt(u.lastLoginAt)}</td>
+          <td>${u.loginCount || 0}</td>
+        </tr>`).join('') || '<tr><td colspan="6">No users yet</td></tr>';
+
+      const cs = data.courseStats;
+      document.getElementById('course-body').innerHTML = cs.map(c => `
+        <tr>
+          <td class="strong">${esc(c.title)}</td>
+          <td>${c.learners}</td>
+          <td>${c.totalLessonsDone}</td>
+          <td>${c.avgCompletionPercent}%</td>
+        </tr>`).join('');
+      document.getElementById('course-empty').hidden = cs.length > 0;
+
+      document.getElementById('m-count').textContent = data.messages.length;
+      document.getElementById('msg-body').innerHTML = data.messages.map(m => `
+        <tr>
+          <td class="strong">${esc(m.name)}<br><span class="muted-note">${esc(m.email)}</span></td>
+          <td>${esc(m.subject)}</td>
+          <td style="max-width:340px">${esc(m.message)}</td>
+          <td>${fmt(m.receivedAt)}</td>
+        </tr>`).join('') || '<tr><td colspan="4">No messages yet</td></tr>';
+    }
+
+    document.getElementById('key-submit').addEventListener('click', async () => {
+      const key = document.getElementById('admin-key').value.trim();
+      const alertBox = document.getElementById('key-alert');
+      alertBox.className = 'alert';
+      try {
+        await loadDash(key);
+        sessionStorage.setItem('maa_admin_key', key);
+      } catch (err) {
+        alertBox.className = 'alert error';
+        alertBox.textContent = err.message;
+      }
+    });
+    document.getElementById('admin-key').addEventListener('keydown', e => {
+      if (e.key === 'Enter') document.getElementById('key-submit').click();
+    });
+
+    // Auto-load if key already in this browser session
+    const saved = sessionStorage.getItem('maa_admin_key');
+    if (saved) loadDash(saved).catch(() => sessionStorage.removeItem('maa_admin_key'));
+  </script>
+</body>
+</html>

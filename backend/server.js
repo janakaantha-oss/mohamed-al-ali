@@ -8,6 +8,8 @@ const coursesRoutes = require('./routes/courses');
 const categoriesRoutes = require('./routes/categories');
 const authRoutes = require('./routes/auth');
 const contactRoutes = require('./routes/contact');
+const progressRoutes = require('./routes/progress');
+const adminRoutes = require('./routes/admin');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -21,6 +23,8 @@ app.use('/api/courses', coursesRoutes);
 app.use('/api/categories', categoriesRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/contact', contactRoutes);
+app.use('/api/progress', progressRoutes);
+app.use('/api/admin', adminRoutes);
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', service: 'mohamed-al-ali-academy', time: new Date().toISOString() });
