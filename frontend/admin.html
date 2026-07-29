@@ -52,6 +52,28 @@
       </div>
 
       <div class="panel">
+        <h2>Grant or revoke access</h2>
+        <p class="muted-note" style="margin-bottom:16px">Manually set a member's plan until Stripe is connected. Paid plans unlock every lesson.</p>
+        <div class="alert" id="plan-alert"></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:end">
+          <div class="field" style="flex:1;min-width:220px;margin:0">
+            <label for="plan-email">Member email</label>
+            <input id="plan-email" type="email" />
+          </div>
+          <div class="field" style="min-width:160px;margin:0">
+            <label for="plan-value">Plan</label>
+            <select id="plan-value">
+              <option value="annual">annual</option>
+              <option value="monthly">monthly</option>
+              <option value="team">team</option>
+              <option value="none">none (revoke)</option>
+            </select>
+          </div>
+          <button class="btn btn-gold" id="plan-save">Update plan</button>
+        </div>
+      </div>
+
+      <div class="panel">
         <h2>Users <span class="pill" id="u-count"></span></h2>
         <table>
           <thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Signed up</th><th>Last login</th><th>Logins</th></tr></thead>
@@ -126,8 +148,7 @@
         </tr>`).join('') || '<tr><td colspan="4">No messages yet</td></tr>';
     }
 
-    document.getElementById('key-submit').addEventListener('click', async () => {
-      const key = document.getElementById('admin-key').value.trim();
+    document.getElementById('key-submit').addEventListener('click', async () => {      const key = document.getElementById('admin-key').value.trim();
       const alertBox = document.getElementById('key-alert');
       alertBox.className = 'alert';
       try {
@@ -140,6 +161,31 @@
     });
     document.getElementById('admin-key').addEventListener('keydown', e => {
       if (e.key === 'Enter') document.getElementById('key-submit').click();
+    });
+
+    // Grant / revoke plan
+    document.getElementById('plan-save').addEventListener('click', async () => {
+      const box = document.getElementById('plan-alert');
+      box.className = 'alert';
+      const key = sessionStorage.getItem('maa_admin_key');
+      try {
+        const res = await fetch('/api/admin/user-plan', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'x-admin-key': key },
+          body: JSON.stringify({
+            email: document.getElementById('plan-email').value.trim(),
+            plan: document.getElementById('plan-value').value
+          })
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || 'Failed');
+        box.className = 'alert ok';
+        box.textContent = `${data.user.email} is now on the "${data.user.plan}" plan.`;
+        loadDash(key);
+      } catch (err) {
+        box.className = 'alert error';
+        box.textContent = err.message;
+      }
     });
 
     // Auto-load if key already in this browser session

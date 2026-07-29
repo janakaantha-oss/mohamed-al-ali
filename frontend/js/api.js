@@ -46,6 +46,7 @@ function renderChrome(active = '') {
         </a>
         <nav class="nav-links" id="nav-links">
           <a href="/browse" class="${active === 'browse' ? 'active' : ''}">Browse Classes</a>
+          ${user ? `<a href="/my-classes" class="${active === 'my-classes' ? 'active' : ''}">My Classes</a>` : ''}
           <a href="/pricing" class="${active === 'pricing' ? 'active' : ''}">Membership</a>
           <a href="/about" class="${active === 'about' ? 'active' : ''}">About</a>
           <a href="/contact" class="${active === 'contact' ? 'active' : ''}">Contact</a>

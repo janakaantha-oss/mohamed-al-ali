@@ -15,7 +15,12 @@ const lessonSchema = new mongoose.Schema({
   title:    String,
   duration: String,
   free:     { type: Boolean, default: false },
-  videoUrl: String            // fill this when you connect Vimeo/Mux/YouTube
+  // Host-agnostic: set videoHost + videoId. Swapping hosts later = change these two fields.
+  // youtube -> videoId is the YouTube ID (e.g. dQw4w9WgXcQ)
+  // vimeo   -> videoId is the Vimeo ID (e.g. 123456789)
+  // bunny   -> videoId is the Bunny library/video GUID path
+  videoHost: { type: String, default: 'youtube' },
+  videoId:   String
 }, { _id: false });
 
 const courseSchema = new mongoose.Schema({
@@ -35,7 +40,8 @@ const courseSchema = new mongoose.Schema({
   description:     String,
   bio:             String,
   trailerNote:     String,
-  trailerUrl:      String,    // fill when video host is connected
+  trailerHost:     { type: String, default: 'youtube' },
+  trailerId:       String,
   lessons:         [lessonSchema]
 }, { versionKey: false });
 

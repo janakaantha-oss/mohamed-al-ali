@@ -17,25 +17,137 @@
     "bio": "Mohamed Al Ali is an Emirati entrepreneur and investor. He founded Al Ali Group in the early nineties and grew it into one of the region's most respected private companies. Known for his calm negotiating style and long-term thinking, he now mentors a new generation of Gulf founders.",
     "trailerNote": "Watch Mohamed introduce the class",
     "lessons": [
-      { "n": 1,  "title": "Meet Your Instructor", "duration": "06:12", "free": true },
-      { "n": 2,  "title": "How I Think About Opportunity", "duration": "14:40", "free": true },
-      { "n": 3,  "title": "The First Deal: Lessons From My Start", "duration": "16:05" },
-      { "n": 4,  "title": "Reading a Market Before Anyone Else", "duration": "13:30" },
-      { "n": 5,  "title": "Cash Flow Is Oxygen", "duration": "15:22" },
-      { "n": 6,  "title": "Negotiation: Prepare More, Talk Less", "duration": "18:45" },
-      { "n": 7,  "title": "Negotiation: The Walk-Away Number", "duration": "12:18" },
-      { "n": 8,  "title": "Structuring Partnerships That Survive", "duration": "17:02" },
-      { "n": 9,  "title": "Hiring: Character Before CV", "duration": "14:11" },
-      { "n": 10, "title": "Delegation Without Losing Control", "duration": "13:56" },
-      { "n": 11, "title": "When to Expand, When to Wait", "duration": "16:38" },
-      { "n": 12, "title": "Surviving a Downturn", "duration": "19:20" },
-      { "n": 13, "title": "Debt, Leverage and Sleep", "duration": "12:44" },
-      { "n": 14, "title": "Reputation as an Asset", "duration": "11:30" },
-      { "n": 15, "title": "Family Business and Succession", "duration": "15:49" },
-      { "n": 16, "title": "Giving Back Without Losing Focus", "duration": "09:57" },
-      { "n": 17, "title": "The Decisions I Would Change", "duration": "13:25" },
-      { "n": 18, "title": "Your First 90 Days: An Action Plan", "duration": "14:52" }
-    ]
+      {
+        "n": 1,
+        "title": "Meet Your Instructor",
+        "duration": "06:12",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": "aqz-KE-bpKQ"
+      },
+      {
+        "n": 2,
+        "title": "How I Think About Opportunity",
+        "duration": "14:40",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": "aqz-KE-bpKQ"
+      },
+      {
+        "n": 3,
+        "title": "The First Deal: Lessons From My Start",
+        "duration": "16:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Reading a Market Before Anyone Else",
+        "duration": "13:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Cash Flow Is Oxygen",
+        "duration": "15:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Negotiation: Prepare More, Talk Less",
+        "duration": "18:45",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Negotiation: The Walk-Away Number",
+        "duration": "12:18",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Structuring Partnerships That Survive",
+        "duration": "17:02",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Hiring: Character Before CV",
+        "duration": "14:11",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Delegation Without Losing Control",
+        "duration": "13:56",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "When to Expand, When to Wait",
+        "duration": "16:38",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "Surviving a Downturn",
+        "duration": "19:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 13,
+        "title": "Debt, Leverage and Sleep",
+        "duration": "12:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 14,
+        "title": "Reputation as an Asset",
+        "duration": "11:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 15,
+        "title": "Family Business and Succession",
+        "duration": "15:49",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 16,
+        "title": "Giving Back Without Losing Focus",
+        "duration": "09:57",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 17,
+        "title": "The Decisions I Would Change",
+        "duration": "13:25",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 18,
+        "title": "Your First 90 Days: An Action Plan",
+        "duration": "14:52",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": "aqz-KE-bpKQ"
   },
   {
     "id": "negotiation-mastery",
@@ -53,19 +165,94 @@
     "description": "Negotiation decides more of your net worth than any other skill. In this focused class, Mohamed Al Ali walks through his full preparation system, the psychology of concessions, negotiating across cultures in the Gulf and beyond, and how to close without leaving relationships on the table.",
     "bio": "Mohamed Al Ali is an Emirati entrepreneur and investor, founder of Al Ali Group.",
     "lessons": [
-      { "n": 1, "title": "Why Most People Lose Before They Sit Down", "duration": "10:15", "free": true },
-      { "n": 2, "title": "The Preparation File", "duration": "14:30" },
-      { "n": 3, "title": "Anchors, Ranges and Silence", "duration": "13:22" },
-      { "n": 4, "title": "Concessions: Give Slowly, Get Twice", "duration": "12:48" },
-      { "n": 5, "title": "Reading the Other Side of the Table", "duration": "15:10" },
-      { "n": 6, "title": "Negotiating Across Cultures", "duration": "16:40" },
-      { "n": 7, "title": "Deadlocks and How to Break Them", "duration": "13:05" },
-      { "n": 8, "title": "Negotiating With Someone More Powerful", "duration": "14:55" },
-      { "n": 9, "title": "Contracts: What I Read First", "duration": "11:32" },
-      { "n": 10, "title": "Renegotiation Without War", "duration": "12:20" },
-      { "n": 11, "title": "Closing and the Last 5 Percent", "duration": "13:44" },
-      { "n": 12, "title": "Live Case Study: A Deal, Start to Finish", "duration": "21:19" }
-    ]
+      {
+        "n": 1,
+        "title": "Why Most People Lose Before They Sit Down",
+        "duration": "10:15",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "The Preparation File",
+        "duration": "14:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Anchors, Ranges and Silence",
+        "duration": "13:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Concessions: Give Slowly, Get Twice",
+        "duration": "12:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Reading the Other Side of the Table",
+        "duration": "15:10",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Negotiating Across Cultures",
+        "duration": "16:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Deadlocks and How to Break Them",
+        "duration": "13:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Negotiating With Someone More Powerful",
+        "duration": "14:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Contracts: What I Read First",
+        "duration": "11:32",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Renegotiation Without War",
+        "duration": "12:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Closing and the Last 5 Percent",
+        "duration": "13:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "Live Case Study: A Deal, Start to Finish",
+        "duration": "21:19",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "startup-zero-to-launch",
@@ -83,21 +270,108 @@
     "description": "Layla Haddad has founded three companies and sold two. Her class is a step-by-step playbook for first-time founders: choosing a problem worth solving, testing demand before you build, pricing with confidence, and surviving the emotional rollercoaster of year one.",
     "bio": "Layla Haddad is a Beirut-born, Dubai-based founder and angel investor focused on consumer technology in MENA.",
     "lessons": [
-      { "n": 1, "title": "The Problem Comes First", "duration": "12:10", "free": true },
-      { "n": 2, "title": "Talking to Customers Without Leading Them", "duration": "14:25" },
-      { "n": 3, "title": "Testing Demand With No Product", "duration": "15:30" },
-      { "n": 4, "title": "Your Unfair Advantage", "duration": "11:18" },
-      { "n": 5, "title": "The Lean First Version", "duration": "16:02" },
-      { "n": 6, "title": "Pricing: Charge From Day One", "duration": "13:40" },
-      { "n": 7, "title": "The First Ten Customers", "duration": "15:15" },
-      { "n": 8, "title": "Co-founders, Equity and Hard Talks", "duration": "14:50" },
-      { "n": 9, "title": "Fundraise or Bootstrap?", "duration": "13:33" },
-      { "n": 10, "title": "The Pitch That Got Me Funded", "duration": "17:28" },
-      { "n": 11, "title": "Metrics That Actually Matter", "duration": "12:45" },
-      { "n": 12, "title": "Hiring Your First Three People", "duration": "13:20" },
-      { "n": 13, "title": "When to Pivot, When to Persist", "duration": "14:08" },
-      { "n": 14, "title": "Your 30-Day Launch Plan", "duration": "15:36" }
-    ]
+      {
+        "n": 1,
+        "title": "The Problem Comes First",
+        "duration": "12:10",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Talking to Customers Without Leading Them",
+        "duration": "14:25",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Testing Demand With No Product",
+        "duration": "15:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Your Unfair Advantage",
+        "duration": "11:18",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "The Lean First Version",
+        "duration": "16:02",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Pricing: Charge From Day One",
+        "duration": "13:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "The First Ten Customers",
+        "duration": "15:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Co-founders, Equity and Hard Talks",
+        "duration": "14:50",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Fundraise or Bootstrap?",
+        "duration": "13:33",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "The Pitch That Got Me Funded",
+        "duration": "17:28",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Metrics That Actually Matter",
+        "duration": "12:45",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "Hiring Your First Three People",
+        "duration": "13:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 13,
+        "title": "When to Pivot, When to Persist",
+        "duration": "14:08",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 14,
+        "title": "Your 30-Day Launch Plan",
+        "duration": "15:36",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "modern-brand-marketing",
@@ -115,18 +389,87 @@
     "description": "Omar Suleiman has built campaigns for regional and global brands. He teaches how to find a sharp position, build a distinctive identity, and design content people actually share — with practical frameworks you can apply the same day.",
     "bio": "Omar Suleiman is a brand strategist who has led creative for consumer brands across the GCC and Europe.",
     "lessons": [
-      { "n": 1, "title": "What a Brand Really Is", "duration": "11:05", "free": true },
-      { "n": 2, "title": "Positioning: Own One Word", "duration": "14:12" },
-      { "n": 3, "title": "The Story Spine", "duration": "13:38" },
-      { "n": 4, "title": "Visual Identity Without a Big Budget", "duration": "15:20" },
-      { "n": 5, "title": "Content That Earns Shares", "duration": "16:44" },
-      { "n": 6, "title": "Paid Ads: When and How", "duration": "14:30" },
-      { "n": 7, "title": "Community Before Audience", "duration": "12:55" },
-      { "n": 8, "title": "Launching a Product People Wait For", "duration": "15:48" },
-      { "n": 9, "title": "Measuring Brand, Not Just Clicks", "duration": "12:15" },
-      { "n": 10, "title": "Rebrands: When It's Time", "duration": "11:40" },
-      { "n": 11, "title": "Case Study: A Local Brand Gone Regional", "duration": "18:22" }
-    ]
+      {
+        "n": 1,
+        "title": "What a Brand Really Is",
+        "duration": "11:05",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Positioning: Own One Word",
+        "duration": "14:12",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "The Story Spine",
+        "duration": "13:38",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Visual Identity Without a Big Budget",
+        "duration": "15:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Content That Earns Shares",
+        "duration": "16:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Paid Ads: When and How",
+        "duration": "14:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Community Before Audience",
+        "duration": "12:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Launching a Product People Wait For",
+        "duration": "15:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Measuring Brand, Not Just Clicks",
+        "duration": "12:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Rebrands: When It's Time",
+        "duration": "11:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Case Study: A Local Brand Gone Regional",
+        "duration": "18:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "investing-first-principles",
@@ -144,20 +487,101 @@
     "description": "Sara Al Mansouri manages long-term portfolios and writes about behavioural finance. Her class strips investing down to first principles: what you are actually buying, why risk and return are inseparable, and how ordinary savers build extraordinary outcomes with time and discipline.",
     "bio": "Sara Al Mansouri is a portfolio manager with fifteen years across regional and global markets.",
     "lessons": [
-      { "n": 1, "title": "What Investing Actually Is", "duration": "12:20", "free": true },
-      { "n": 2, "title": "Risk: The Price of Return", "duration": "13:45" },
-      { "n": 3, "title": "Compounding, Properly Understood", "duration": "14:10" },
-      { "n": 4, "title": "Stocks, Bonds, Property, Gold", "duration": "16:30" },
-      { "n": 5, "title": "Funds and Index Investing", "duration": "15:05" },
-      { "n": 6, "title": "Building Your First Portfolio", "duration": "14:55" },
-      { "n": 7, "title": "Behaviour: Your Biggest Enemy", "duration": "13:28" },
-      { "n": 8, "title": "Market Crashes and What To Do", "duration": "14:40" },
-      { "n": 9, "title": "Income Investing", "duration": "12:35" },
-      { "n": 10, "title": "Real Estate in Your Plan", "duration": "15:12" },
-      { "n": 11, "title": "Tax, Fees and Friction", "duration": "11:50" },
-      { "n": 12, "title": "Reviewing Without Tinkering", "duration": "10:44" },
-      { "n": 13, "title": "A Plan for the Next 20 Years", "duration": "13:16" }
-    ]
+      {
+        "n": 1,
+        "title": "What Investing Actually Is",
+        "duration": "12:20",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Risk: The Price of Return",
+        "duration": "13:45",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Compounding, Properly Understood",
+        "duration": "14:10",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Stocks, Bonds, Property, Gold",
+        "duration": "16:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Funds and Index Investing",
+        "duration": "15:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Building Your First Portfolio",
+        "duration": "14:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Behaviour: Your Biggest Enemy",
+        "duration": "13:28",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Market Crashes and What To Do",
+        "duration": "14:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Income Investing",
+        "duration": "12:35",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Real Estate in Your Plan",
+        "duration": "15:12",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Tax, Fees and Friction",
+        "duration": "11:50",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "Reviewing Without Tinkering",
+        "duration": "10:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 13,
+        "title": "A Plan for the Next 20 Years",
+        "duration": "13:16",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "public-speaking-presence",
@@ -175,17 +599,80 @@
     "description": "Rashid Karim coaches executives and founders for keynotes, investor pitches and media. His class covers message structure, voice and body, handling nerves, and adapting from a boardroom of five to a stage of five thousand.",
     "bio": "Rashid Karim is a communication coach who has prepared speakers for global stages and billion-dirham pitches.",
     "lessons": [
-      { "n": 1, "title": "Presence Is a Decision", "duration": "10:30", "free": true },
-      { "n": 2, "title": "One Message, Three Points", "duration": "13:15" },
-      { "n": 3, "title": "Openings That Earn Attention", "duration": "12:40" },
-      { "n": 4, "title": "Voice: Pace, Pitch and Pause", "duration": "14:22" },
-      { "n": 5, "title": "Body: Stillness and Movement", "duration": "13:08" },
-      { "n": 6, "title": "Nerves: Use Them, Don't Fight Them", "duration": "12:55" },
-      { "n": 7, "title": "Slides That Support, Not Replace You", "duration": "13:30" },
-      { "n": 8, "title": "Q&A and Hostile Rooms", "duration": "14:45" },
-      { "n": 9, "title": "Speaking on Camera", "duration": "12:18" },
-      { "n": 10, "title": "Rehearsal: The Professional's Secret", "duration": "11:52" }
-    ]
+      {
+        "n": 1,
+        "title": "Presence Is a Decision",
+        "duration": "10:30",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "One Message, Three Points",
+        "duration": "13:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Openings That Earn Attention",
+        "duration": "12:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Voice: Pace, Pitch and Pause",
+        "duration": "14:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Body: Stillness and Movement",
+        "duration": "13:08",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Nerves: Use Them, Don't Fight Them",
+        "duration": "12:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Slides That Support, Not Replace You",
+        "duration": "13:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Q&A and Hostile Rooms",
+        "duration": "14:45",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Speaking on Camera",
+        "duration": "12:18",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Rehearsal: The Professional's Secret",
+        "duration": "11:52",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "ai-for-business",
@@ -203,19 +690,94 @@
     "description": "Dr. Nadia Farouk advises boards on AI strategy. Her class explains how modern AI actually works in plain language, where it creates real value, how to run your first pilots, and the risks every leader should understand before deploying.",
     "bio": "Dr. Nadia Farouk holds a PhD in machine learning and advises enterprises across the Gulf on AI adoption.",
     "lessons": [
-      { "n": 1, "title": "What AI Can and Cannot Do", "duration": "13:20", "free": true },
-      { "n": 2, "title": "Large Language Models in Plain Language", "duration": "15:10" },
-      { "n": 3, "title": "Where AI Creates Value First", "duration": "14:35" },
-      { "n": 4, "title": "Automating Without Breaking Trust", "duration": "13:48" },
-      { "n": 5, "title": "AI in Marketing and Sales", "duration": "14:20" },
-      { "n": 6, "title": "AI in Operations and Finance", "duration": "13:55" },
-      { "n": 7, "title": "Your First Pilot in 30 Days", "duration": "15:40" },
-      { "n": 8, "title": "Build, Buy or Partner", "duration": "13:12" },
-      { "n": 9, "title": "Data: The Real Bottleneck", "duration": "14:05" },
-      { "n": 10, "title": "Risk, Privacy and Regulation", "duration": "15:25" },
-      { "n": 11, "title": "Upskilling Your Team", "duration": "12:38" },
-      { "n": 12, "title": "An AI Roadmap for the Next Year", "duration": "14:47" }
-    ]
+      {
+        "n": 1,
+        "title": "What AI Can and Cannot Do",
+        "duration": "13:20",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Large Language Models in Plain Language",
+        "duration": "15:10",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Where AI Creates Value First",
+        "duration": "14:35",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Automating Without Breaking Trust",
+        "duration": "13:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "AI in Marketing and Sales",
+        "duration": "14:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "AI in Operations and Finance",
+        "duration": "13:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Your First Pilot in 30 Days",
+        "duration": "15:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Build, Buy or Partner",
+        "duration": "13:12",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Data: The Real Bottleneck",
+        "duration": "14:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Risk, Privacy and Regulation",
+        "duration": "15:25",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Upskilling Your Team",
+        "duration": "12:38",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "An AI Roadmap for the Next Year",
+        "duration": "14:47",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "design-thinking-taste",
@@ -233,18 +795,87 @@
     "description": "Yusuf Demir runs a design studio serving startups and cultural institutions. He teaches the fundamentals that make work feel intentional: composition, typography, colour systems, and how to critique your own work honestly.",
     "bio": "Yusuf Demir is an Istanbul-born designer whose studio works across product, brand and print.",
     "lessons": [
-      { "n": 1, "title": "Taste Is Trainable", "duration": "10:45", "free": true },
-      { "n": 2, "title": "Composition and Hierarchy", "duration": "14:30" },
-      { "n": 3, "title": "Typography: The 80 Percent", "duration": "15:55" },
-      { "n": 4, "title": "Colour With Intent", "duration": "13:40" },
-      { "n": 5, "title": "Spacing and Rhythm", "duration": "12:25" },
-      { "n": 6, "title": "Designing With Real Content", "duration": "13:18" },
-      { "n": 7, "title": "Interfaces People Understand", "duration": "14:50" },
-      { "n": 8, "title": "Brand Systems in Practice", "duration": "13:35" },
-      { "n": 9, "title": "The Critique Method", "duration": "12:48" },
-      { "n": 10, "title": "Working With Clients", "duration": "13:22" },
-      { "n": 11, "title": "Portfolio: Show Thinking, Not Just Pixels", "duration": "12:57" }
-    ]
+      {
+        "n": 1,
+        "title": "Taste Is Trainable",
+        "duration": "10:45",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Composition and Hierarchy",
+        "duration": "14:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Typography: The 80 Percent",
+        "duration": "15:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Colour With Intent",
+        "duration": "13:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Spacing and Rhythm",
+        "duration": "12:25",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Designing With Real Content",
+        "duration": "13:18",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Interfaces People Understand",
+        "duration": "14:50",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Brand Systems in Practice",
+        "duration": "13:35",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "The Critique Method",
+        "duration": "12:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Working With Clients",
+        "duration": "13:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Portfolio: Show Thinking, Not Just Pixels",
+        "duration": "12:57",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "peak-performance-mindset",
@@ -262,17 +893,80 @@
     "description": "Khalid Rahma works with athletes and executives on the mental side of performance. His class covers attention in a distracted world, building habits that hold under pressure, managing stress, and recovering like a professional.",
     "bio": "Khalid Rahma is a performance psychologist working with elite athletes and business leaders across the region.",
     "lessons": [
-      { "n": 1, "title": "Performance Is a System", "duration": "11:20", "free": true },
-      { "n": 2, "title": "Deep Focus in a Loud World", "duration": "14:05" },
-      { "n": 3, "title": "Habits: Design, Don't Rely on Willpower", "duration": "13:42" },
-      { "n": 4, "title": "Morning and Evening Architecture", "duration": "12:30" },
-      { "n": 5, "title": "Stress: The Dose Makes the Poison", "duration": "13:55" },
-      { "n": 6, "title": "Sleep as a Competitive Edge", "duration": "13:10" },
-      { "n": 7, "title": "Training the Body for the Mind", "duration": "12:44" },
-      { "n": 8, "title": "Setbacks and Self-Talk", "duration": "13:28" },
-      { "n": 9, "title": "Sustainable Ambition", "duration": "12:15" },
-      { "n": 10, "title": "Your Personal Performance Protocol", "duration": "13:36" }
-    ]
+      {
+        "n": 1,
+        "title": "Performance Is a System",
+        "duration": "11:20",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Deep Focus in a Loud World",
+        "duration": "14:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Habits: Design, Don't Rely on Willpower",
+        "duration": "13:42",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Morning and Evening Architecture",
+        "duration": "12:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Stress: The Dose Makes the Poison",
+        "duration": "13:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Sleep as a Competitive Edge",
+        "duration": "13:10",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Training the Body for the Mind",
+        "duration": "12:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Setbacks and Self-Talk",
+        "duration": "13:28",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Sustainable Ambition",
+        "duration": "12:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Your Personal Performance Protocol",
+        "duration": "13:36",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "emirati-modern-kitchen",
@@ -290,20 +984,101 @@
     "description": "Chef Mariam Obaid runs an award-winning kitchen celebrating Khaleeji cuisine. She teaches knife skills, spice blending, rice mastery, seafood, and how to plate food you're proud to serve — with recipes rooted in the Gulf and techniques from classical training.",
     "bio": "Chef Mariam Obaid is an Emirati chef and restaurateur championing modern Khaleeji cuisine.",
     "lessons": [
-      { "n": 1, "title": "My Kitchen Philosophy", "duration": "09:50", "free": true },
-      { "n": 2, "title": "Knives: Grip, Cut, Care", "duration": "14:20" },
-      { "n": 3, "title": "The Gulf Spice Cabinet", "duration": "15:35" },
-      { "n": 4, "title": "Building Flavour: Toast, Bloom, Layer", "duration": "14:48" },
-      { "n": 5, "title": "Rice Mastery: Machboos and Beyond", "duration": "17:22" },
-      { "n": 6, "title": "Seafood: Buying and Butchery", "duration": "15:10" },
-      { "n": 7, "title": "Grilled Fish, Charred Right", "duration": "14:32" },
-      { "n": 8, "title": "Slow Meat: Patience and Heat", "duration": "16:40" },
-      { "n": 9, "title": "Breads and the Morning Table", "duration": "13:55" },
-      { "n": 10, "title": "Sauces, Chutneys and Daqoos", "duration": "12:38" },
-      { "n": 11, "title": "Dessert: Dates Three Ways", "duration": "13:44" },
-      { "n": 12, "title": "Plating: Eat With the Eyes First", "duration": "12:20" },
-      { "n": 13, "title": "A Full Menu, Start to Finish", "duration": "19:15" }
-    ]
+      {
+        "n": 1,
+        "title": "My Kitchen Philosophy",
+        "duration": "09:50",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Knives: Grip, Cut, Care",
+        "duration": "14:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "The Gulf Spice Cabinet",
+        "duration": "15:35",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Building Flavour: Toast, Bloom, Layer",
+        "duration": "14:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Rice Mastery: Machboos and Beyond",
+        "duration": "17:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Seafood: Buying and Butchery",
+        "duration": "15:10",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Grilled Fish, Charred Right",
+        "duration": "14:32",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Slow Meat: Patience and Heat",
+        "duration": "16:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Breads and the Morning Table",
+        "duration": "13:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "Sauces, Chutneys and Daqoos",
+        "duration": "12:38",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Dessert: Dates Three Ways",
+        "duration": "13:44",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 12,
+        "title": "Plating: Eat With the Eyes First",
+        "duration": "12:20",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 13,
+        "title": "A Full Menu, Start to Finish",
+        "duration": "19:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "storytelling-that-sells",
@@ -321,18 +1096,87 @@
     "description": "Hana Qassem writes books and campaigns. Her class covers the mechanics of story, writing with clarity, editing ruthlessly, and persuasion that respects the reader — whether you're writing a novel chapter or a landing page.",
     "bio": "Hana Qassem is a published author and copywriter whose commercial work spans regional and international brands.",
     "lessons": [
-      { "n": 1, "title": "Why Stories Work on Humans", "duration": "11:40", "free": true },
-      { "n": 2, "title": "Structure: Desire, Obstacle, Change", "duration": "14:15" },
-      { "n": 3, "title": "Voice: Sounding Like Yourself", "duration": "12:50" },
-      { "n": 4, "title": "Clarity: One Idea Per Sentence", "duration": "13:05" },
-      { "n": 5, "title": "Openings and Endings", "duration": "13:30" },
-      { "n": 6, "title": "Editing: Kill Your Darlings", "duration": "14:25" },
-      { "n": 7, "title": "Persuasion Without Manipulation", "duration": "13:48" },
-      { "n": 8, "title": "Writing for Brands", "duration": "12:35" },
-      { "n": 9, "title": "Headlines and Hooks", "duration": "11:58" },
-      { "n": 10, "title": "The Daily Writing Habit", "duration": "10:52" },
-      { "n": 11, "title": "Workshop: Rewriting a Real Piece", "duration": "16:30" }
-    ]
+      {
+        "n": 1,
+        "title": "Why Stories Work on Humans",
+        "duration": "11:40",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Structure: Desire, Obstacle, Change",
+        "duration": "14:15",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Voice: Sounding Like Yourself",
+        "duration": "12:50",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Clarity: One Idea Per Sentence",
+        "duration": "13:05",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Openings and Endings",
+        "duration": "13:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Editing: Kill Your Darlings",
+        "duration": "14:25",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Persuasion Without Manipulation",
+        "duration": "13:48",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "Writing for Brands",
+        "duration": "12:35",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Headlines and Hooks",
+        "duration": "11:58",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 10,
+        "title": "The Daily Writing Habit",
+        "duration": "10:52",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 11,
+        "title": "Workshop: Rewriting a Real Piece",
+        "duration": "16:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   },
   {
     "id": "endurance-champions-discipline",
@@ -350,15 +1194,72 @@
     "description": "Faisal Al Nuaimi has competed in endurance events across five continents. He teaches how to structure training around a real life, fuel properly, avoid injury, and build the mental toughness that carries into business and family.",
     "bio": "Faisal Al Nuaimi is an Emirati endurance athlete and coach with podium finishes in desert ultramarathons.",
     "lessons": [
-      { "n": 1, "title": "Discipline Transfers", "duration": "10:25", "free": true },
-      { "n": 2, "title": "Training Around a Real Life", "duration": "13:40" },
-      { "n": 3, "title": "Base, Build, Peak", "duration": "14:12" },
-      { "n": 4, "title": "Fuel: Eating for Performance", "duration": "13:55" },
-      { "n": 5, "title": "Heat: Training in the Gulf", "duration": "14:30" },
-      { "n": 6, "title": "Injury: Prevention Over Cure", "duration": "13:18" },
-      { "n": 7, "title": "Race Day Execution", "duration": "13:45" },
-      { "n": 8, "title": "The Dark Miles: Mental Toughness", "duration": "14:50" },
-      { "n": 9, "title": "Your 12-Week Plan", "duration": "13:22" }
-    ]
+      {
+        "n": 1,
+        "title": "Discipline Transfers",
+        "duration": "10:25",
+        "free": true,
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 2,
+        "title": "Training Around a Real Life",
+        "duration": "13:40",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 3,
+        "title": "Base, Build, Peak",
+        "duration": "14:12",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 4,
+        "title": "Fuel: Eating for Performance",
+        "duration": "13:55",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 5,
+        "title": "Heat: Training in the Gulf",
+        "duration": "14:30",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 6,
+        "title": "Injury: Prevention Over Cure",
+        "duration": "13:18",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 7,
+        "title": "Race Day Execution",
+        "duration": "13:45",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 8,
+        "title": "The Dark Miles: Mental Toughness",
+        "duration": "14:50",
+        "videoHost": "youtube",
+        "videoId": ""
+      },
+      {
+        "n": 9,
+        "title": "Your 12-Week Plan",
+        "duration": "13:22",
+        "videoHost": "youtube",
+        "videoId": ""
+      }
+    ],
+    "trailerHost": "youtube",
+    "trailerId": ""
   }
 ]

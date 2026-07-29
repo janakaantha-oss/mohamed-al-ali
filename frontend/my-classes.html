@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Classes — Mohamed Al Ali Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="site-nav"></header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="seam" style="justify-content:center">Your library</p>
+      <h1>My classes</h1>
+      <p class="lead" style="text-align:center">Pick up where you left off.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px">
+    <div class="container" id="my-root">
+      <p class="skeleton">Loading your progress…</p>
+    </div>
+  </section>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      renderChrome('my-classes');
+      const root = document.getElementById('my-root');
+
+      if (!Auth.user) {
+        root.innerHTML = `<div class="center">
+          <p class="lead" style="margin:0 auto 24px">Log in to see the classes you've started.</p>
+          <a class="btn btn-gold btn-lg" href="/login">Log in</a>
+        </div>`;
+        return;
+      }
+
+      try {
+        const { progress } = await api('/progress/me');
+        if (!progress.length) {
+          root.innerHTML = `<div class="center">
+            <p class="lead" style="margin:0 auto 24px">You haven't started a class yet. Every class has a free opening lesson.</p>
+            <a class="btn btn-gold btn-lg" href="/browse">Browse classes</a>
+          </div>`;
+          return;
+        }
+
+        root.innerHTML = `<div class="my-list">${progress.map(p => `
+          <a class="my-card" href="/course?id=${p.courseId}">
+            <div class="my-card-top">
+              <h3>${p.title}</h3>
+              <span class="my-pct">${p.percent}%</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${p.percent}%"></div></div>
+            <p class="muted-line" style="margin-top:10px">${p.completed} of ${p.total} lessons completed</p>
+          </a>`).join('')}</div>`;
+      } catch (err) {
+        root.innerHTML = `<p class="skeleton">Could not load your progress. ${err.message}</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

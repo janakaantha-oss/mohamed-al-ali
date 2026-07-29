@@ -55,4 +55,25 @@ router.get('/overview', requireAdmin, async (req, res) => {
   }
 });
 
+// POST /api/admin/user-plan  { email, plan }  (header: x-admin-key)
+// Manually grant/revoke access until Stripe is connected.
+router.post('/user-plan', requireAdmin, async (req, res) => {
+  try {
+    const { email, plan } = req.body || {};
+    const allowed = ['none', 'monthly', 'annual', 'team'];
+    if (!email || !allowed.includes(plan)) {
+      return res.status(400).json({ error: `email and plan (${allowed.join(', ')}) are required` });
+    }
+    const user = await User.findOneAndUpdate(
+      { email: String(email).trim().toLowerCase() },
+      { $set: { plan } },
+      { new: true }
+    ).select('-passwordHash');
+    if (!user) return res.status(404).json({ error: 'No account with that email' });
+    res.json({ ok: true, user });
+  } catch (err) {
+    res.status(500).json({ error: 'Could not update plan' });
+  }
+});
+
 module.exports = router;
