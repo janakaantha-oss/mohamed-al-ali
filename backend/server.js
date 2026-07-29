@@ -2,6 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
+const connectDB = require('./db');
 
 const coursesRoutes = require('./routes/courses');
 const categoriesRoutes = require('./routes/categories');
@@ -40,6 +41,8 @@ app.get('*', (req, res, next) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`Mohamed Al Ali Academy API running on port ${PORT}`);
+connectDB().then(() => {
+  app.listen(PORT, () => {
+    console.log(`Mohamed Al Ali Academy API running on port ${PORT}`);
+  });
 });

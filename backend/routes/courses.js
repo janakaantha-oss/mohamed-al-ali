@@ -1,45 +1,40 @@
 const express = require('express');
 const router = express.Router();
-const courses = require('../data/courses.json');
+const { Course } = require('../models');
 
-// GET /api/courses            -> all courses (summary)
-// GET /api/courses?category=x -> filter by category
-// GET /api/courses?featured=1 -> featured only
-// GET /api/courses?q=term     -> search title/instructor
-router.get('/', (req, res) => {
-  let result = courses;
+const SUMMARY_FIELDS = '-_id -lessons -description -bio';
 
-  if (req.query.category) {
-    result = result.filter(c => c.category === req.query.category);
-  }
-  if (req.query.featured) {
-    result = result.filter(c => c.featured);
-  }
-  if (req.query.q) {
-    const q = String(req.query.q).toLowerCase();
-    result = result.filter(c =>
-      c.title.toLowerCase().includes(q) ||
-      c.instructor.toLowerCase().includes(q) ||
-      c.short.toLowerCase().includes(q)
-    );
-  }
+// GET /api/courses  (?category= &featured=1 &q=)
+router.get('/', async (req, res) => {
+  try {
+    const filter = {};
+    if (req.query.category) filter.category = req.query.category;
+    if (req.query.featured) filter.featured = true;
+    if (req.query.q) {
+      const rx = new RegExp(String(req.query.q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+      filter.$or = [{ title: rx }, { instructor: rx }, { short: rx }];
+    }
 
-  // Summary shape (no lesson list) for listings
-  const summary = result.map(({ lessons, description, bio, ...rest }) => rest);
-  res.json({ count: summary.length, courses: summary });
+    const courses = await Course.find(filter).select(SUMMARY_FIELDS).lean();
+    res.json({ count: courses.length, courses });
+  } catch (err) {
+    res.status(500).json({ error: 'Could not load courses' });
+  }
 });
 
-// GET /api/courses/:id -> full course incl. lessons
-router.get('/:id', (req, res) => {
-  const course = courses.find(c => c.id === req.params.id);
-  if (!course) return res.status(404).json({ error: 'Course not found' });
+// GET /api/courses/:id — full course + related
+router.get('/:id', async (req, res) => {
+  try {
+    const course = await Course.findOne({ id: req.params.id }).select('-_id').lean();
+    if (!course) return res.status(404).json({ error: 'Course not found' });
 
-  const related = courses
-    .filter(c => c.category === course.category && c.id !== course.id)
-    .slice(0, 3)
-    .map(({ lessons, description, bio, ...rest }) => rest);
+    const related = await Course.find({ category: course.category, id: { $ne: course.id } })
+      .select(SUMMARY_FIELDS).limit(3).lean();
 
-  res.json({ course, related });
+    res.json({ course, related });
+  } catch (err) {
+    res.status(500).json({ error: 'Could not load course' });
+  }
 });
 
 module.exports = router;
