@@ -1,0 +1,13 @@
+[
+  { "id": "business",       "name": "Business & Leadership",   "nameAr": "الأعمال والقيادة",      "tagline": "Build, lead and scale with conviction.", "icon": "briefcase" },
+  { "id": "entrepreneurship","name": "Entrepreneurship",        "nameAr": "ريادة الأعمال",          "tagline": "From first idea to first million.",      "icon": "rocket" },
+  { "id": "marketing",      "name": "Marketing & Sales",       "nameAr": "التسويق والمبيعات",      "tagline": "Win attention. Close with confidence.",  "icon": "megaphone" },
+  { "id": "finance",        "name": "Finance & Investing",     "nameAr": "المال والاستثمار",       "tagline": "Make money work harder than you do.",    "icon": "chart" },
+  { "id": "communication",  "name": "Communication",           "nameAr": "فن التواصل",             "tagline": "Speak so the room leans in.",            "icon": "mic" },
+  { "id": "technology",     "name": "Technology & AI",         "nameAr": "التقنية والذكاء الاصطناعي","tagline": "Use tomorrow's tools today.",           "icon": "cpu" },
+  { "id": "design",         "name": "Design & Creativity",     "nameAr": "التصميم والإبداع",       "tagline": "Taste is a skill. Train it.",            "icon": "pen" },
+  { "id": "wellness",       "name": "Wellness & Mindset",      "nameAr": "الصحة والعقلية",         "tagline": "Perform without burning out.",           "icon": "leaf" },
+  { "id": "culinary",       "name": "Culinary Arts",           "nameAr": "فنون الطهي",             "tagline": "Cook with technique, serve with pride.", "icon": "chef" },
+  { "id": "writing",        "name": "Writing & Storytelling",  "nameAr": "الكتابة والسرد",         "tagline": "Words that move people to act.",         "icon": "book" },
+  { "id": "performance",    "name": "Sports & Performance",    "nameAr": "الرياضة والأداء",        "tagline": "Discipline you can carry anywhere.",     "icon": "trophy" }
+]

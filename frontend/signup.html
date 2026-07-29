@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create account — Mohamed Al Ali Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="site-nav"></header>
+
+  <section class="form-page">
+    <div class="form-card">
+      <p class="seam">Join the academy</p>
+      <h1>Create your account</h1>
+      <p class="sub">Free to join — watch the opening lesson of every class.</p>
+
+      <div class="alert" id="form-alert"></div>
+
+      <div class="field">
+        <label for="s-name">Full name</label>
+        <input id="s-name" type="text" autocomplete="name" />
+      </div>
+      <div class="field">
+        <label for="s-email">Email</label>
+        <input id="s-email" type="email" autocomplete="email" />
+      </div>
+      <div class="field">
+        <label for="s-password">Password</label>
+        <input id="s-password" type="password" autocomplete="new-password" />
+      </div>
+      <button class="btn btn-gold btn-block btn-lg" id="s-submit">Create account</button>
+
+      <p class="form-note">Already a member? <a href="/login">Log in</a></p>
+    </div>
+  </section>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      renderChrome();
+      const alertBox = document.getElementById('form-alert');
+      const submit = async () => {
+        alertBox.className = 'alert';
+        try {
+          const { token, user } = await api('/auth/signup', {
+            method: 'POST',
+            body: JSON.stringify({
+              name: document.getElementById('s-name').value,
+              email: document.getElementById('s-email').value,
+              password: document.getElementById('s-password').value
+            })
+          });
+          Auth.save(token, user);
+          window.location.href = '/browse';
+        } catch (err) {
+          alertBox.className = 'alert error';
+          alertBox.textContent = err.message;
+        }
+      };
+      document.getElementById('s-submit').addEventListener('click', submit);
+      document.getElementById('s-password').addEventListener('keydown', e => e.key === 'Enter' && submit());
+    });
+  </script>
+</body>
+</html>

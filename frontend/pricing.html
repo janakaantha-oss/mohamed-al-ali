@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership — Mohamed Al Ali Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="site-nav"></header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="seam" style="justify-content:center">Membership</p>
+      <h1>One membership. Every class.</h1>
+      <p class="lead" style="text-align:center">All plans include every class, workbook and future release. Prices in AED, billed as shown.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="plan reveal">
+          <h3>Monthly</h3>
+          <p style="color:var(--muted);font-size:.9rem">Flexible, cancel anytime</p>
+          <div class="price">79 <span>AED / month</span></div>
+          <ul>
+            <li>Every class in the library</li>
+            <li>All workbooks and templates</li>
+            <li>Watch on any device</li>
+            <li>New classes as they release</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="/signup">Choose Monthly</a>
+        </div>
+
+        <div class="plan popular reveal">
+          <span class="tag">Most popular</span>
+          <h3>Annual</h3>
+          <p style="color:var(--muted);font-size:.9rem">Two months free</p>
+          <div class="price">790 <span>AED / year</span></div>
+          <ul>
+            <li>Everything in Monthly</li>
+            <li>Offline viewing in the app</li>
+            <li>Priority access to live sessions</li>
+            <li>Certificate of completion per class</li>
+          </ul>
+          <a class="btn btn-gold btn-block" href="/signup">Choose Annual</a>
+        </div>
+
+        <div class="plan reveal">
+          <h3>Teams</h3>
+          <p style="color:var(--muted);font-size:.9rem">For companies of 5+</p>
+          <div class="price">Custom <span>per seat</span></div>
+          <ul>
+            <li>Everything in Annual</li>
+            <li>Team progress dashboard</li>
+            <li>Invoicing and centralized billing</li>
+            <li>Dedicated account support</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="/contact">Talk to us</a>
+        </div>
+      </div>
+
+      <div class="quote mt-4" style="margin-top:80px">
+        <blockquote>“The annual plan paid for itself in the first negotiation chapter alone.”</blockquote>
+        <cite>Member review — Dubai</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <h2>Start with the free previews.</h2>
+    <p>Create a free account and watch the opening lessons of every class.</p>
+    <a class="btn btn-gold btn-lg" href="/signup">Create free account</a>
+  </section>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => renderChrome('pricing'));</script>
+</body>
+</html>

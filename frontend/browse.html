@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Classes — Mohamed Al Ali Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="nav" id="site-nav"></header>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="seam" style="justify-content:center">The Library</p>
+      <h1>Browse all classes</h1>
+      <p class="lead" style="text-align:center">Filter by category, or search for an instructor or a skill.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="field" style="max-width:420px;margin:0 auto 30px">
+        <input type="search" id="search-input" placeholder="Search classes or instructors…" aria-label="Search classes" />
+      </div>
+      <div class="cat-rail" id="cat-rail" style="justify-content:center;flex-wrap:wrap"></div>
+      <div class="course-grid mt-4" id="course-grid"><p class="skeleton">Loading classes…</p></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="site-footer"></footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/browse.js"></script>
+</body>
+</html>
